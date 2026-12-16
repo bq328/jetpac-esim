@@ -12,7 +12,7 @@ bash <(curl -Ls https://raw.githubusercontent.com/bq328/jetpac-esim/main/jp.sh)
 备用镜像（raw 访问不稳时用）：
 
 ```bash
-bash <(curl -Ls https://cdn.jsdelivr.net/gh/bq328/jetpac-esim@main/jp.sh)
+bash <(curl -Ls https://cdn.jsdelivr.net/gh/bq328/jetpac-esim@v2.0/jp.sh)
 ```
 
 ## 主菜单
